@@ -1205,3 +1205,88 @@ footer {
 .texto-legal th, .texto-legal td { border: 1px solid #ccc; padding: 8px 10px; text-align: left; vertical-align: top; }
 .texto-legal th { background: #f0f3f7; }
 .completar { background: #fff3a8; padding: 0 3px; }
+
+
+/* ==============================================
+   AJUSTE DEFINITIVO DEL LOGO BELTS TRADING
+   Este bloque debe permanecer al final del archivo.
+   ============================================== */
+#cabecera .logo {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+#cabecera .logo img {
+    display: block;
+    height: 82px;
+    width: auto;
+    max-width: 290px;
+    object-fit: contain;
+    object-position: left center;
+    border-radius: 0;
+}
+
+@media (max-width: 768px) {
+    #cabecera .logo img {
+        height: 64px;
+        max-width: 220px;
+    }
+}
+/* =========================================
+   LOGO CORPORATIVO BELTS TRADING
+   ========================================= */
+
+header .logo,
+#cabecera .logo {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    line-height: 0;
+}
+
+header .logo img,
+#cabecera .logo img {
+    display: block;
+    height: 84px !important;
+    width: auto !important;
+    max-width: 245px;
+    object-fit: contain;
+    object-position: left center;
+    background: transparent !important;
+    border: 0;
+    border-radius: 0 !important;
+    box-shadow: none;
+    transition: transform 0.2s ease;
+}
+
+/* Efecto al pasar el ratón */
+header .logo:hover img,
+#cabecera .logo:hover img {
+    transform: scale(1.025);
+}
+
+/* TABLETS Y MÓVILES */
+@media (max-width: 768px) {
+
+    header#cabecera,
+    #cabecera {
+        padding: 8px 4%;
+    }
+
+    header .logo img,
+    #cabecera .logo img {
+        height: 64px !important;
+        max-width: 185px;
+    }
+}
+
+/* MÓVILES PEQUEÑOS */
+@media (max-width: 380px) {
+
+    header .logo img,
+    #cabecera .logo img {
+        height: 56px !important;
+        max-width: 155px;
+    }
+}
